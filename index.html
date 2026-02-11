@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Groupe 4 - Publics Spécifiques - CORRIGÉ</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f7971e 0%, #ffd200 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #f57f17 0%, #f9a825 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+            padding: 30px;
+            background: #f8f9fa;
+            border-radius: 15px;
+            border-left: 5px solid #f57f17;
+        }
+
+        .section-title {
+            font-size: 1.8em;
+            color: #f57f17;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .strategy-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .strategy-label {
+            font-weight: 700;
+            color: #f57f17;
+            font-size: 1.1em;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .strategy-content {
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .info-box {
+            background: #e3f2fd;
+            border-left: 4px solid #2196F3;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .warning-box {
+            background: #fff3e0;
+            border-left: 4px solid #ff9800;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .success-box {
+            background: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .accessibility-box {
+            background: #fff9c4;
+            border-left: 4px solid #f57f17;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        .highlight {
+            background: #fff59d;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-weight: 600;
+        }
+
+        .quote {
+            font-style: italic;
+            color: #666;
+            border-left: 3px solid #f57f17;
+            padding-left: 15px;
+            margin: 15px 0;
+        }
+
+        strong {
+            color: #f57f17;
+        }
+
+        .vocab-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        .vocab-table th {
+            background: #f57f17;
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        .vocab-table td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .vocab-table tr:nth-child(even) {
+            background: #f5f5f5;
+        }
+
+        .print-button {
+            background: #f57f17;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 8px;
+            font-size: 1.1em;
+            cursor: pointer;
+            display: block;
+            margin: 30px auto;
+            transition: all 0.3s;
+        }
+
+        .print-button:hover {
+            background: #e65100;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(245,127,23,0.3);
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+            }
+            .print-button {
+                display: none;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .content {
+                padding: 20px;
+            }
+            .section {
+                padding: 20px;
+            }
+            h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="badge">🟡 GROUPE 4</div>
+            <h1>Publics Spécifiques</h1>
+            <div class="subtitle">Stratégie prévention VSS - CORRIGÉ</div>
+            <div class="subtitle">♿ FLE • Insertion • Handicap</div>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <div class="section-title">🎯 Stratégie clé</div>
+                <div class="strategy-card">
+                    <div class="strategy-content">
+                        <strong>Accessibilité et adaptation maximale</strong>
+                        <p style="margin-top: 10px;">Pour les publics spécifiques, l'enjeu majeur est de garantir que TOUTES les personnes, quelles que soient leurs spécificités (langue, situation sociale, handicap), aient accès aux informations de prévention VSS de manière claire et compréhensible. Adapter ≠ infantiliser.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">⏰ Timing</div>
+                <div class="strategy-card">
+                    <div class="strategy-label">⏱️ Durée recommandée</div>
+                    <div class="strategy-content">
+                        <ul>
+                            <li><span class="highlight">Même durée que contexte standard</span> (selon type de formation : courte/moyenne/longue)</li>
+                            <li><strong>MAIS</strong> : Temps supplémentaire nécessaire pour explications/traductions</li>
+                            <li><strong>Répétitions nécessaires</strong> pour l'ancrage des messages clés</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="info-box">
+                    <strong>💡 Pourquoi plus de temps ?</strong>
+                    <p style="margin-top: 10px;">Les adaptations (traductions, FALC, LSF, pictogrammes) et les vérifications de compréhension prennent du temps. Prévoir 1,5 à 2 fois le temps standard pour garantir une réelle appropriation.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">📋 Format par public</div>
+                
+                <div class="strategy-card">
+                    <div class="strategy-label">🌍 FLE / Migrants</div>
+                    <div class="strategy-content">
+                        <ul>
+                            <li><strong>Supports visuels</strong> - Pictogrammes universels, vidéos sans texte ou multilingues</li>
+                            <li><strong>Traduction</strong> - Documents dans les langues principales du groupe si possible</li>
+                            <li><strong>Exemples universels</strong> - Situations compréhensibles quelle que soit la culture d'origine</li>
+                            <li><strong>Vérification de compréhension</strong> - Reformulation, questions ouvertes</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="strategy-card">
+                    <div class="strategy-label">💼 Insertion / Précarité</div>
+                    <div class="strategy-content">
+                        <div class="warning-box">
+                            <strong>⚠️ Message crucial à faire passer :</strong>
+                            <div class="quote" style="margin-top: 10px;">
+                                "Ce n'est pas normal même si vous avez besoin du diplôme/du travail. Vos droits ne dépendent PAS de votre situation."
+                            </div>
+                            <p style="margin-top: 10px;">Insister sur les <strong>droits inaliénables</strong> - La précarité ne justifie JAMAIS de tolérer des violences ou du harcèlement.</p>
+                        </div>
+                        <ul style="margin-top: 10px;">
+                            <li>Déconstruire l'idée que "je dois accepter ça pour garder ma place"</li>
+                            <li>Rappeler que la loi protège TOUT LE MONDE, indépendamment du statut</li>
+                            <li>Coordination avec services sociaux pour accompagnement global</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="strategy-card">
+                    <div class="strategy-label">🧠 Handicap cognitif</div>
+                    <div class="strategy-content">
+                        <ul>
+                            <li><strong>Messages très simples et répétés</strong> - Phrases courtes, un concept à la fois</li>
+                            <li><strong>Exemples concrets du quotidien</strong> - Situations vécues ou facilement imaginables</li>
+                            <li><strong>Format FALC</strong> (Facile À Lire et à Comprendre) - Norme d'accessibilité cognitive</li>
+                            <li><strong>Supports visuels et manipulation</strong> - Cartes, pictogrammes, mises en situation</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="strategy-card">
+                    <div class="strategy-label">👂👁️ Handicap sensoriel</div>
+                    <div class="strategy-content">
+                        <ul>
+                            <li><strong>LSF</strong> (Langue des Signes Française) - Interprète ou vidéos signées</li>
+                            <li><strong>Documents adaptés</strong> - Braille, gros caractères, contrastes élevés</li>
+                            <li><strong>Audio-description</strong> pour supports vidéos</li>
+                            <li><strong>Sous-titres</strong> systématiques</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">💬 Message essentiel adapté</div>
+                <div class="success-box">
+                    <div class="quote">
+                        "En France, la loi protège tout le monde. Personne n'a le droit de te toucher si tu ne veux pas. Personne n'a le droit de dire des choses qui te dérangent encore et encore. Tu as le droit de dire NON. Et tu peux demander de l'aide."
+                    </div>
+                    <p style="margin-top: 15px;"><strong>Caractéristiques du message adapté :</strong></p>
+                    <ul style="margin-top: 10px;">
+                        <li>✅ Vocabulaire simple et universel</li>
+                        <li>✅ Phrases courtes (sujet + verbe + complément)</li>
+                        <li>✅ Tutoiement pour proximité (selon le public)</li>
+                        <li>✅ Affirmation claire des droits</li>
+                        <li>✅ Autonomisation : "Tu as le droit" / "Tu peux"</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">📚 Vocabulaire simplifié</div>
+                <div class="accessibility-box">
+                    <strong>Tableau de correspondance - Concepts clés en langage accessible :</strong>
+                    <table class="vocab-table">
+                        <thead>
+                            <tr>
+                                <th>Concept juridique</th>
+                                <th>Formulation simplifiée</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Consentement</strong></td>
+                                <td>Dire oui librement, sans peur</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Harcèlement</strong></td>
+                                <td>Répéter des choses ou des gestes qui dérangent</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Agression sexuelle</strong></td>
+                                <td>Toucher ou forcer quelqu'un sans son accord</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Violences sexistes</strong></td>
+                                <td>Dire ou faire du mal à cause du genre (homme/femme)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Signalement</strong></td>
+                                <td>Dire à quelqu'un de confiance ce qui s'est passé</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">⚠️ Points de vigilance</div>
+                <div class="warning-box">
+                    <ul>
+                        <li><strong>Attention aux différences culturelles</strong> - Expliquer la loi française avec respect des sensibilités, sans jugement des cultures d'origine</li>
+                        <li><strong>Public souvent plus vulnérable</strong> - Informer le stagiaire de l'existence de services sociaux MAIS ce n'est PAS au formateur de coordonner avec eux (rôle des services spécialisés)</li>
+                        <li><strong>Numéros multilingues / accessibles</strong>
+                            <ul style="margin-left: 20px; margin-top: 5px;">
+                                <li>3919 - Violences femmes info (multilingue)</li>
+                                <li><strong>CIMADE</strong> : 03 83 98 44 74 (pour migrants)</li>
+                                <li>Associations locales adaptées au handicap</li>
+                            </ul>
+                        </li>
+                        <li><strong>Ne pas infantiliser</strong> - Adapter ≠ simplifier à l'extrême. Respecter l'intelligence et l'autonomie</li>
+                        <li><strong>Partenaires essentiels</strong> - Interprètes, associations spécialisées, référents handicap</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">🚧 Gestion des obstacles</div>
+                
+                <div class="strategy-card">
+                    <div class="strategy-label">🌍 Objection : "Dans mon pays ce n'est pas comme ça"</div>
+                    <div class="strategy-content">
+                        <strong>Réponse :</strong> "Je comprends, ET en France la loi dit que... pour protéger tout le monde"
+                        <div class="info-box" style="margin-top: 15px;">
+                            <strong>Posture à adopter :</strong>
+                            <ul style="margin-top: 10px;">
+                                <li><strong>Reconnaissance :</strong> "Je comprends que..." (valider sans approuver)</li>
+                                <li><strong>Connecteur "ET" (pas "mais") :</strong> Évite l'opposition frontale</li>
+                                <li><strong>Rappel factuel du cadre légal français :</strong> Non négociable pour la sécurité de tous</li>
+                                <li><strong>Universalité de la protection :</strong> "Pour protéger tout le monde, vous y compris"</li>
+                            </ul>
+                            <p style="margin-top: 10px;"><em>Exemple complet :</em></p>
+                            <div class="quote" style="margin-top: 10px;">
+                                "Je comprends que dans certains pays les règles soient différentes. ET ici en France, la loi protège tout le monde de la même manière. Personne ne peut vous forcer à faire quelque chose contre votre volonté. C'est important pour votre sécurité."
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="strategy-card">
+                    <div class="strategy-label">❓ Situation : Incompréhension des mots</div>
+                    <div class="strategy-content">
+                        <strong>Action :</strong> Pictogrammes + jeux de rôle simples
+                        <div class="success-box" style="margin-top: 15px;">
+                            <strong>Stratégies concrètes :</strong>
+                            <ul style="margin-top: 10px;">
+                                <li><strong>Pictogrammes universels</strong>
+                                    <ul style="margin-left: 20px; margin-top: 5px;">
+                                        <li>✅ Feu vert = OK, j'accepte</li>
+                                        <li>🛑 Stop = Non, je refuse</li>
+                                        <li>🚫 Interdit = La loi dit NON</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Jeux de rôle très simples</strong>
+                                    <ul style="margin-left: 20px; margin-top: 5px;">
+                                        <li>Scène 1 : Quelqu'un dit NON → On arrête tout de suite</li>
+                                        <li>Scène 2 : Quelqu'un répète encore et encore → C'est du harcèlement</li>
+                                        <li>Scène 3 : Quelqu'un demande de l'aide → On écoute et on aide</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Gestes et mime</strong> - Pour illustrer consentement, refus, aide</li>
+                                <li><strong>Traduction par pairs</strong> - Utiliser les stagiaires bilingues du groupe comme relais</li>
+                                <li><strong>Vérification de compréhension</strong> - "Peux-tu me redire avec tes mots ce que ça veut dire ?"</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">📌 Récapitulatif - Adaptation par public</div>
+                <div class="success-box">
+                    <strong>Checklist adaptation VSS pour publics spécifiques :</strong>
+                    <ul style="margin-top: 15px;">
+                        <li>✅ <strong>Identifier le public :</strong> FLE, insertion, handicap cognitif/sensoriel ?</li>
+                        <li>✅ <strong>Prévoir temps supplémentaire :</strong> x1,5 à x2 pour adaptations et répétitions</li>
+                        <li>✅ <strong>Vocabulaire accessible :</strong> Utiliser le tableau de correspondance</li>
+                        <li>✅ <strong>Supports visuels :</strong> Pictogrammes, vidéos, jeux de rôle</li>
+                        <li>✅ <strong>Message central :</strong> "La loi protège tout le monde" + "Tu as le droit de dire NON"</li>
+                        <li>✅ <strong>Numéros adaptés :</strong> CIMADE (migrants), structures accessibles (handicap)</li>
+                        <li>✅ <strong>Partenaires mobilisés :</strong> Interprètes, associations spécialisées</li>
+                        <li>✅ <strong>Vérification compréhension :</strong> Reformulation, questions ouvertes</li>
+                        <li>✅ <strong>Posture respectueuse :</strong> Adapter sans infantiliser</li>
+                    </ul>
+                </div>
+            </div>
+
+            <button class="print-button" onclick="window.print()">🖨️ Imprimer / Télécharger en PDF</button>
+        </div>
+    </div>
+</body>
+</html>
